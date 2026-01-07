@@ -1,0 +1,8 @@
+{
+  "name": "Dodo - Secure Ephemeral Messaging",
+  "description": "A 100% secure, zero-trace messaging app. Messages, calls, and files are transmitted instantly and never stored on any server.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
